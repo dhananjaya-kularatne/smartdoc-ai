@@ -1,0 +1,47 @@
+# ===========================
+# Virtual Environment
+# ===========================
+
+venv/
+env/
+ENV/
+
+# ===========================
+# Secret Keys - CRITICAL
+# ===========================
+# Contains API keys
+.env
+.env.local
+.env.production
+
+# ===========================
+# Python Cache Files
+# ===========================
+# Python creates these automatically, don't need them in Git
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# ===========================
+# Uploaded Files
+# ===========================
+# Don't commit user uploads
+uploads/
+
+# ===========================
+# IDE / Editor Files
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store          # Mac
+Thumbs.db          # Windows
+desktop.ini        # Windows
